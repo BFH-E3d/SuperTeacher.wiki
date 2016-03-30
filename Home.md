@@ -4,5 +4,6 @@ Welcome to the SuperTeacher wiki!
 
 * https://www.ubisoft.com/en-GB/game/valiant-hearts/
 
-Valiant Hearts
+Valiant Hearts:
+
 C'est un jeu video très semblable au notre.
