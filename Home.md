@@ -1,6 +1,8 @@
 Welcome to the SuperTeacher wiki!
 
-# SDL Tutorial
-- http://lazyfoo.net/tutorials/SDL/index.php#Hello%20SDL
+# Liens pour inspiration:
 
---> http://lazyfoo.net/tutorials/SDL/01_hello_SDL/index2.php
+* https://www.ubisoft.com/en-GB/game/valiant-hearts/
+
+Valiant Hearts
+C'est un jeu video très semblable au notre.
