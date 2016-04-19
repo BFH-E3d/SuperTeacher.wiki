@@ -10,7 +10,8 @@ Welcome to the SuperTeacher wiki!
 
 # Livres:
 
-http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list
+Liste des livres bien: http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list
+Sur réseaux BFH ou en VPN, on peux lire certain livre : http://proquest.safaribooksonline.com
 
 # Liens pour inspiration:
 
