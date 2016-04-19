@@ -8,6 +8,8 @@ Welcome to the SuperTeacher wiki!
 * Boost log2: http://www.boost.org/doc/libs/1_58_0/libs/log/doc/html/index.html
 * JSON parser: http://nlohmann.github.io/json/ and https://github.com/nlohmann/json
 
+# Livres:
+
 # Liens pour inspiration:
 
 * https://www.ubisoft.com/en-GB/game/valiant-hearts/
