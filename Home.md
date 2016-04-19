@@ -10,6 +10,8 @@ Welcome to the SuperTeacher wiki!
 
 # Livres:
 
+http://stackoverflow.com/questions/388242/the-definitive-c-book-guide-and-list
+
 # Liens pour inspiration:
 
 * https://www.ubisoft.com/en-GB/game/valiant-hearts/
